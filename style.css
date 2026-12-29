@@ -1,0 +1,506 @@
+/* Font Awesome CDN */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
+
+/*Google Fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root{
+    --body: #FFFFFF;
+    --col1: #F5F5FA;
+    --footer: #F5F5FA;
+    --text1: #202033;
+    --text2: #7B7B84;
+    --text3: #6552CF;
+    --text4: #000000;
+    --text5: #ffffff;
+    --btn1: #6552CF;
+    --font1: "Inter", sans-serif;
+    --font2: "Plus Jakarta Sans", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.mw-m{
+    max-width: 1700px;
+    margin: auto;
+}
+
+.mb{
+    margin-bottom: 100px;
+}
+
+.mt{
+    margin-top: 100px;
+}
+
+/*Common items*/
+.common-btn{
+    padding: 10px 25px;
+    border: none;
+    background-color: var(--btn1);
+    border-radius: 5px;
+    color: var(--text5);
+    font-size: 16px;
+    font-family: var(--font1);
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+}
+
+.common-hover-btn{
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+body{
+    background-color: var(--body);
+}
+
+header{
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    gap: 200px;
+    font-family: var(--font2);
+}
+
+.nav-start{
+    display: flex;
+    align-items: center;
+    font-family: var(--font2);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.nav-middle ul{
+    display: flex;
+    gap: 15px;
+}
+
+.nav-middle ul li{
+    list-style: none;
+}
+
+.nav-middle ul li a{
+    text-decoration: none;
+    color: var(--text2);
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+    background-color: var(--col1);
+    padding: 35px;
+    font-family: var(--font2);
+    border-radius: 25px;
+}
+
+.discover{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 20px;
+    font-family: var(--font1);
+}
+
+.dis-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.dis-head h2{
+    font-size: 24px;
+    color: var(--text4);
+}
+
+.dis-head p{
+    font-size: 14px;
+    color: var(--text2);
+}
+
+.dis-searchAndClr{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.searchBox{
+    flex: 1;
+    display: flex;
+}
+
+.searchBox input{
+    width: 100%;
+    height: 46px;
+    padding: 0 16px;
+    background-color: var(--col1);
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: var(--text4);
+    outline: none;
+}
+
+.searchBox input::placeholder{
+    color: var(--text2);
+}
+
+.clr-btn{
+    height: 46px;
+    padding: 0 16px;
+    border: none;
+    background-color: var(--col1);
+    color: var(--text2);
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.locAndDate{
+    display: flex;
+    gap: 12px;
+    width: 100%;
+}
+
+.loc, .month{
+    flex: 1;
+    min-width: 0;
+    height: 46px;
+    padding: 0 16px;
+    background-color: var(--body);
+    border: 1px solid var(--text2);
+    border-radius: 8px;
+    color: var(--text1);
+    cursor: pointer;
+    outline: none;
+}
+
+.loc:focus, .month:focus{
+    border-color: #9ca3af;
+}
+
+.chips{
+    width: 100%;
+}
+
+.chips ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chips ul li{
+    list-style: none;
+    background-color: var(--text2);
+    padding: 10px 15px;
+    border-radius: 50px;
+    color: white;
+    font-family: var(--font1);
+    cursor: pointer;
+}
+
+.eventCards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.singleCard{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.cardImg img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.cardDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px;
+}
+
+.cardChip{
+    color: var(--text2);
+    font-family: var(--font2);
+}
+
+.cardName{
+    font-size: 20px;
+    font-family: var(--font1);
+    font-weight: bold;
+}
+
+.date, .location{
+    color: var(--text2);
+    font-family: var(--font2);
+}
+
+.cardBottom{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--text2);
+    font-family: var(--font2);
+    align-items: center;
+}
+
+.cardBottom a{
+    text-decoration: none;
+    color: var(--text3);
+    font-family: var(--font2);
+    font-weight: bold;
+}
+
+#regForm input {
+    width: 100%;
+    height: 46px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: var(--font1);
+    font-size: 14px;
+    outline: none;
+}
+
+#regForm input:focus {
+    border-color: var(--btn1);
+}
+
+.footSection{
+    background-color: var(--footer);
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 25px;
+}
+
+.footLeft{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footLeft .name{
+    font-size: 25px;
+    font-family: var(--font1);
+    font-weight: bold;
+}
+
+.des{
+    color: var(--text2);
+    font-family: var(--font2);
+}
+
+.footCenter, .footRight{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footExplore, .footInfo{
+    font-family: var(--font1);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footCenter ul, .footRight ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footCenter ul li, .footRight ul li{
+    list-style: none;
+    font-family: var(--font2);
+    color: var(--text2);
+}
+
+.copyright{
+    text-align: center;
+    font-family: var(--font1);
+    color: var(--text2);
+    padding: 25px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+/*For Responsive Devices*/
+@media screen and (max-width: 1024px) {
+    .mw-m{
+        width: 95%;
+    }
+    .mt{
+        margin-top: 60px;
+    }
+    .mb{
+        margin-bottom: 60px;
+    }
+    .nav{
+        gap: 30px;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .eventCards{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .mw-m{
+        width: 94%;
+    }
+    .mt{
+        margin-top: 35px;
+    }
+    .mb{
+        margin-bottom: 35px;
+    }
+    .common-btn{
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+    header{
+        margin-top: 20px;
+    }
+    .nav{
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+    }
+    .nav-start{
+        font-size: 20px;
+    }
+    .logo{
+        height: 32px;
+    }
+    .nav-middle{
+        justify-content: center;
+        gap: 25px;
+    }
+    .hero{
+        padding: 30px 15px;
+        gap: 20px;
+        border-radius: 15px;
+    }
+    .hero h1{
+        font-size: 28px;
+    }
+    .hero p{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .discover{
+        padding: 10px 0;
+    }
+    .dis-head h2{
+        font-size: 20px;
+    }
+    .dis-head p{
+        font-size: 12px;
+    }
+
+    .searchBox{
+        min-width: 0;
+    }
+    .dis-searchAndClr{
+        gap: 8px;
+    }
+    .locAndDate{
+        gap: 8px;
+    }
+    .loc, .month{
+        padding: 0 10px;
+        font-size: 13px;
+    }
+
+    .chips ul{
+        gap: 6px;
+    }
+    .chips ul li{
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .eventCards{
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    .cardImg{
+        height: 200px;
+    }
+    .cardName{
+        font-size: 18px;
+    }
+    .cardBottom{
+        font-size: 14px;
+    }
+
+    footer{
+        flex-wrap: wrap;
+        padding: 20px 10px;
+        gap: 25px;
+    }
+    .footLeft{
+        width: 100%;
+    }
+    .footCenter, .footRight{
+        flex: 1;
+    }
+    .footExplore, .footInfo{
+        font-size: 16px;
+    }
+    .footCenter ul li, .footRight ul li{
+        font-size: 14px;
+    }
+
+    .copyright{
+        font-size: 12px;
+        padding: 20px;
+    }
+
+    dialog{
+        padding: 16px !important;
+        max-height: 85dvh !important;
+    }
+
+    #regForm input{
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventFinder - Event Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="mb">
+        <div class="nav mw-m common-row-flex">
+         <div class="nav-start">
+            <img src="./assets/eventsphere.svg" alt="logo" class="logo"> EventSphere
+        </div>
+
+        <div class="nav-middle">
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i> Discover</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-end">
+            <button class="common-btn common-hover-btn">Explore Now</button>
+        </div>
+    </div>
+    </header>
+
+    <main id="main">
+        <div class="hero mw-m mb">
+            <div class="hero-top">
+                <h1 class="hero-bigText">Make memories not just plans</h1>
+            <p class="hero-details">Explore exciting experiences and discover something worth stepping out for.</p>
+            </div>
+            <div class="hero-bottom">
+                <button class="common-btn hero-btn common-hover-btn">Explore Now</button>
+            </div>
+        </div>
+
+        <div class="discover mw-m" id="discover">
+            <div class="dis-head">
+                <h2>Discover Events</h2>
+                <p>0 events</p>
+            </div>
+
+            <div class="dis-searchAndClr">
+                <form class="searchBox">
+                    <input type="text" placeholder="Search Events Here...">
+                </form>
+                <button type="button" class="clr-btn">Clear</button>
+            </div>
+
+            <div class="locAndDate">
+                <select name="location" id="location" class="loc">
+                    <option value="">Anywhere</option>
+                    <option value="bangladesh">Bangladesh</option>
+                    <option value="india">India</option>
+                    <option value="japan">Japan</option>
+                    <option value="thailand">Thailand</option>
+                    <option value="china">China</option>
+                </select>
+
+                <select name="month" id="month" class="month">
+                    <option value="">Any Month</option>
+                    <option value="jan">January</option>
+                    <option value="feb">February</option>
+                    <option value="mar">March</option>
+                    <option value="apr">April</option>
+                    <option value="may">May</option>
+                    <option value="june">June</option>
+                    <option value="july">July</option>
+                    <option value="aug">August</option>
+                    <option value="sep">September</option>
+                    <option value="oct">October</option>
+                    <option value="nov">November</option>
+                    <option value="dec">December</option>
+                </select>
+            </div>
+
+            <div class="chips">
+                <ul>
+                    <li>All</li>
+                    <li>Technology</li>
+                    <li>Art</li>
+                    <li>Music</li>
+                    <li>Food</li>
+                    <li>Sports</li>
+                    <li>Business</li>
+                </ul>
+            </div>
+
+            <div class="eventCards">
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/01.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Technology</p>
+                        <p class="cardName">Future Forward Summit</p>
+                        <p class="date">Jan 9-10 AM</p>
+                        <p class="location">Dhaka, Bangladesh</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">Free</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/02.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Business</p>
+                        <p class="cardName">Startup Conversations</p>
+                        <p class="date">Jun 28 - 4 PM</p>
+                        <p class="location">Beijing, China</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">$20</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/03.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Art</p>
+                        <p class="cardName">The Creative Weekend</p>
+                        <p class="date">Feb 16 - 3 PM</p>
+                        <p class="location">Tokyo, Japan</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">Free</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/04.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Music</p>
+                        <p class="cardName">Sunset Sounds</p>
+                        <p class="date">Mar 23 - 5 PM</p>
+                        <p class="location">Mumbai, India</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">$10</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/05.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Food</p>
+                        <p class="cardName">Taste of the City</p>
+                        <p class="date">Apr 12 - 12 PM</p>
+                        <p class="location">Bangkok, Thailand</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">Free</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="singleCard">
+                    <div class="cardImg">
+                        <img src="./assets/card-imgs/06.png" alt="imgCard">
+                    </div>
+
+                    <div class="cardDetails">
+                        <p class="cardChip">Sports</p>
+                        <p class="cardName">Weekend Wellness</p>
+                        <p class="date">May 24 - 7 AM</p>
+                        <p class="location">Dhaka, Bangladesh</p>
+                        <div class="cardBottom">
+                            <p class="cardpay">Free</p>
+                            <a href="#"><p class="cardDetbtn">View Details</p></a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="footSection">
+
+            <footer>
+                <div class="footLeft">
+                    <p class="name">EventSphere</p>
+                    <p class="des">Discover experiences. Make Connections</p>
+                </div>
+
+                <div class="footCenter">
+                    <p class="footExplore">Explore</p>
+                    <ul>
+                        <li>Home</li>
+                        <li>Discover</li>
+                        <li>Events</li>
+                    </ul>
+                </div>
+
+                <div class="footRight">
+                    <p class="footInfo">Information</p>
+                        <ul>
+                            <li>Event discovery</li>
+                            <li>Registration preview</li>
+                        </ul>
+                </div>
+   
+            </footer>
+            <div class="copyright">&copy; Shahriar Ahmed Riaz</div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
